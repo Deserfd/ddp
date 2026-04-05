@@ -1,0 +1,8 @@
+.DS_Store
+.gocache/
+.gotmp/
+/agent
+var/
+*.db
+*.db-shm
+*.db-wal
